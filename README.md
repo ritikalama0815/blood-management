@@ -4,7 +4,7 @@ A full-stack web application designed to simplify blood donation and management 
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The **Blood Management System** is a web-based platform developed to improve the efficiency of blood donation management.
 
@@ -12,37 +12,37 @@ The application provides a user-friendly interface where donors can learn about 
 
 ---
 
-## ✨ Features
+## Features
 
-### 🩸 Donor Information
+### Donor Information
 - Provides blood donation eligibility guidelines.
 - Explains donation requirements and restrictions.
 - Helps users understand the donation process.
 
-### 🏥 Recipient Support
+###  Recipient Support
 - Displays blood group compatibility information.
 - Shows which blood groups can donate to and receive from others.
 - Helps recipients understand their blood requirements.
 
-### 💻 Interactive User Interface
+### Interactive User Interface
 - Responsive design for desktop, tablet, and mobile devices.
 - Modern and clean user experience.
 - Interactive sections and popup information displays.
 
-### 📚 Blood Education
+### Blood Education
 - Information about:
   - Blood groups
   - Donation frequency
   - Eligibility criteria
   - Donation process
 
-### 🔐 Backend Integration
+### Backend Integration
 - Dynamic data management through backend APIs.
 - Organized handling of blood-related information.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - React.js
@@ -62,7 +62,7 @@ The application provides a user-friendly interface where donors can learn about 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 
@@ -90,7 +90,7 @@ blood-management/
 
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the Repository
 
@@ -162,7 +162,7 @@ http://localhost:5000
 
 ---
 
-## 🩸 Blood Compatibility Chart
+##  Blood Compatibility Chart
 
 | Blood Type | Can Donate To    | Can Receive From |
 | ---------- | ---------------- | ---------------- |
@@ -177,7 +177,7 @@ http://localhost:5000
 
 ---
 
-## 🎯 Future Improvements
+## Future Improvements
 
 * User authentication system
 * Real-time blood availability tracking
@@ -189,4 +189,3 @@ http://localhost:5000
 ---
 
 
-[1]: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes?source=post_page-----808c1dff7a9c----------------------&utm_source=chatgpt.com "About the repository README file - GitHub Docs"
